@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="200" viewBox="0 0 900 200" role="img" aria-labelledby="title desc">
+<title id="title">JXCKY</title>
+<desc id="desc">Floating JXCKY in a shifting blue gradient, with a fading thirty-percent reflection beneath. Teal and pink tapered light trails orbit the name.</desc>
+<defs>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2=".5" spreadMethod="reflect">
+    <stop stop-color="#2979E8"/><stop offset=".5" stop-color="#9ADFFF"/><stop offset="1" stop-color="#368EF5"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-.4 0;.4 0;-.4 0" dur="6s" repeatCount="indefinite"/>
+  </linearGradient>
+  <filter id="soft" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="9"/></filter>
+  <filter id="bloom" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+  <path id="orbit" d="M225 100a225 57 0 1 1 450 0a225 57 0 1 1-450 0"/>
+  <clipPath id="back"><rect width="900" height="100"/></clipPath>
+  <clipPath id="front"><rect y="100" width="900" height="100"/></clipPath>
+  <g id="lights">
+    <use xlink:href="#orbit" fill="none" stroke="#39C5BB" stroke-width="1" opacity=".1"/>
+    <circle r="0.080" fill="#39C5BB" opacity="0.000"><animateMotion dur="7s" begin="-6.20000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.154" fill="#39C5BB" opacity="0.006"><animateMotion dur="7s" begin="-6.20889s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.208" fill="#39C5BB" opacity="0.012"><animateMotion dur="7s" begin="-6.21778s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.258" fill="#39C5BB" opacity="0.019"><animateMotion dur="7s" begin="-6.22667s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.304" fill="#39C5BB" opacity="0.025"><animateMotion dur="7s" begin="-6.23556s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.347" fill="#39C5BB" opacity="0.032"><animateMotion dur="7s" begin="-6.24444s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.389" fill="#39C5BB" opacity="0.040"><animateMotion dur="7s" begin="-6.25333s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.430" fill="#39C5BB" opacity="0.047"><animateMotion dur="7s" begin="-6.26222s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.469" fill="#39C5BB" opacity="0.054"><animateMotion dur="7s" begin="-6.27111s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.508" fill="#39C5BB" opacity="0.062"><animateMotion dur="7s" begin="-6.28000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.546" fill="#39C5BB" opacity="0.070"><animateMotion dur="7s" begin="-6.28889s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.582" fill="#39C5BB" opacity="0.077"><animateMotion dur="7s" begin="-6.29778s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.619" fill="#39C5BB" opacity="0.085"><animateMotion dur="7s" begin="-6.30667s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.654" fill="#39C5BB" opacity="0.093"><animateMotion dur="7s" begin="-6.31556s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.689" fill="#39C5BB" opacity="0.101"><animateMotion dur="7s" begin="-6.32444s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.724" fill="#39C5BB" opacity="0.109"><animateMotion dur="7s" begin="-6.33333s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.758" fill="#39C5BB" opacity="0.117"><animateMotion dur="7s" begin="-6.34222s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.792" fill="#39C5BB" opacity="0.125"><animateMotion dur="7s" begin="-6.35111s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.825" fill="#39C5BB" opacity="0.133"><animateMotion dur="7s" begin="-6.36000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.858" fill="#39C5BB" opacity="0.141"><animateMotion dur="7s" begin="-6.36889s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.891" fill="#39C5BB" opacity="0.149"><animateMotion dur="7s" begin="-6.37778s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.923" fill="#39C5BB" opacity="0.157"><animateMotion dur="7s" begin="-6.38667s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.955" fill="#39C5BB" opacity="0.166"><animateMotion dur="7s" begin="-6.39556s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.986" fill="#39C5BB" opacity="0.174"><animateMotion dur="7s" begin="-6.40444s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.018" fill="#39C5BB" opacity="0.182"><animateMotion dur="7s" begin="-6.41333s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.049" fill="#39C5BB" opacity="0.191"><animateMotion dur="7s" begin="-6.42222s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.080" fill="#39C5BB" opacity="0.199"><animateMotion dur="7s" begin="-6.43111s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.111" fill="#39C5BB" opacity="0.207"><animateMotion dur="7s" begin="-6.44000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.141" fill="#39C5BB" opacity="0.216"><animateMotion dur="7s" begin="-6.44889s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.171" fill="#39C5BB" opacity="0.224"><animateMotion dur="7s" begin="-6.45778s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.201" fill="#39C5BB" opacity="0.233"><animateMotion dur="7s" begin="-6.46667s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.231" fill="#39C5BB" opacity="0.242"><animateMotion dur="7s" begin="-6.47556s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.261" fill="#39C5BB" opacity="0.250"><animateMotion dur="7s" begin="-6.48444s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.290" fill="#39C5BB" opacity="0.259"><animateMotion dur="7s" begin="-6.49333s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.319" fill="#39C5BB" opacity="0.267"><animateMotion dur="7s" begin="-6.50222s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.348" fill="#39C5BB" opacity="0.276"><animateMotion dur="7s" begin="-6.51111s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.377" fill="#39C5BB" opacity="0.285"><animateMotion dur="7s" begin="-6.52000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.406" fill="#39C5BB" opacity="0.293"><animateMotion dur="7s" begin="-6.52889s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.435" fill="#39C5BB" opacity="0.302"><animateMotion dur="7s" begin="-6.53778s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.463" fill="#39C5BB" opacity="0.311"><animateMotion dur="7s" begin="-6.54667s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.491" fill="#39C5BB" opacity="0.320"><animateMotion dur="7s" begin="-6.55556s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.519" fill="#39C5BB" opacity="0.328"><animateMotion dur="7s" begin="-6.56444s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.547" fill="#39C5BB" opacity="0.337"><animateMotion dur="7s" begin="-6.57333s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.575" fill="#39C5BB" opacity="0.346"><animateMotion dur="7s" begin="-6.58222s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.603" fill="#39C5BB" opacity="0.355"><animateMotion dur="7s" begin="-6.59111s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.631" fill="#39C5BB" opacity="0.364"><animateMotion dur="7s" begin="-6.60000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.658" fill="#39C5BB" opacity="0.373"><animateMotion dur="7s" begin="-6.60889s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.686" fill="#39C5BB" opacity="0.382"><animateMotion dur="7s" begin="-6.61778s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.713" fill="#39C5BB" opacity="0.391"><animateMotion dur="7s" begin="-6.62667s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.740" fill="#39C5BB" opacity="0.400"><animateMotion dur="7s" begin="-6.63556s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.767" fill="#39C5BB" opacity="0.409"><animateMotion dur="7s" begin="-6.64444s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.794" fill="#39C5BB" opacity="0.418"><animateMotion dur="7s" begin="-6.65333s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.821" fill="#39C5BB" opacity="0.427"><animateMotion dur="7s" begin="-6.66222s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.848" fill="#39C5BB" opacity="0.436"><animateMotion dur="7s" begin="-6.67111s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.874" fill="#39C5BB" opacity="0.445"><animateMotion dur="7s" begin="-6.68000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.901" fill="#39C5BB" opacity="0.454"><animateMotion dur="7s" begin="-6.68889s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.927" fill="#39C5BB" opacity="0.463"><animateMotion dur="7s" begin="-6.69778s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.954" fill="#39C5BB" opacity="0.472"><animateMotion dur="7s" begin="-6.70667s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.980" fill="#39C5BB" opacity="0.481"><animateMotion dur="7s" begin="-6.71556s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.006" fill="#39C5BB" opacity="0.490"><animateMotion dur="7s" begin="-6.72444s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.032" fill="#39C5BB" opacity="0.499"><animateMotion dur="7s" begin="-6.73333s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.058" fill="#39C5BB" opacity="0.508"><animateMotion dur="7s" begin="-6.74222s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.084" fill="#39C5BB" opacity="0.518"><animateMotion dur="7s" begin="-6.75111s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.110" fill="#39C5BB" opacity="0.527"><animateMotion dur="7s" begin="-6.76000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.135" fill="#39C5BB" opacity="0.536"><animateMotion dur="7s" begin="-6.76889s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.161" fill="#39C5BB" opacity="0.545"><animateMotion dur="7s" begin="-6.77778s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.187" fill="#39C5BB" opacity="0.555"><animateMotion dur="7s" begin="-6.78667s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.212" fill="#39C5BB" opacity="0.564"><animateMotion dur="7s" begin="-6.79556s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.238" fill="#39C5BB" opacity="0.573"><animateMotion dur="7s" begin="-6.80444s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.263" fill="#39C5BB" opacity="0.582"><animateMotion dur="7s" begin="-6.81333s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.288" fill="#39C5BB" opacity="0.592"><animateMotion dur="7s" begin="-6.82222s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.313" fill="#39C5BB" opacity="0.601"><animateMotion dur="7s" begin="-6.83111s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.339" fill="#39C5BB" opacity="0.610"><animateMotion dur="7s" begin="-6.84000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.364" fill="#39C5BB" opacity="0.620"><animateMotion dur="7s" begin="-6.84889s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.389" fill="#39C5BB" opacity="0.629"><animateMotion dur="7s" begin="-6.85778s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.414" fill="#39C5BB" opacity="0.638"><animateMotion dur="7s" begin="-6.86667s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.438" fill="#39C5BB" opacity="0.648"><animateMotion dur="7s" begin="-6.87556s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.463" fill="#39C5BB" opacity="0.657"><animateMotion dur="7s" begin="-6.88444s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.488" fill="#39C5BB" opacity="0.666"><animateMotion dur="7s" begin="-6.89333s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.513" fill="#39C5BB" opacity="0.676"><animateMotion dur="7s" begin="-6.90222s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.537" fill="#39C5BB" opacity="0.685"><animateMotion dur="7s" begin="-6.91111s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.562" fill="#39C5BB" opacity="0.695"><animateMotion dur="7s" begin="-6.92000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.586" fill="#39C5BB" opacity="0.704"><animateMotion dur="7s" begin="-6.92889s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.611" fill="#39C5BB" opacity="0.714"><animateMotion dur="7s" begin="-6.93778s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.635" fill="#39C5BB" opacity="0.723"><animateMotion dur="7s" begin="-6.94667s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.659" fill="#39C5BB" opacity="0.732"><animateMotion dur="7s" begin="-6.95556s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.684" fill="#39C5BB" opacity="0.742"><animateMotion dur="7s" begin="-6.96444s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.708" fill="#39C5BB" opacity="0.751"><animateMotion dur="7s" begin="-6.97333s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.732" fill="#39C5BB" opacity="0.761"><animateMotion dur="7s" begin="-6.98222s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.756" fill="#39C5BB" opacity="0.770"><animateMotion dur="7s" begin="-6.99111s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.080" fill="#FF7BAC" opacity="0.000"><animateMotion dur="7s" begin="-3.06000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.173" fill="#FF7BAC" opacity="0.010"><animateMotion dur="7s" begin="-3.06846s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.242" fill="#FF7BAC" opacity="0.022"><animateMotion dur="7s" begin="-3.07692s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.305" fill="#FF7BAC" opacity="0.034"><animateMotion dur="7s" begin="-3.08538s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.363" fill="#FF7BAC" opacity="0.046"><animateMotion dur="7s" begin="-3.09385s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.418" fill="#FF7BAC" opacity="0.059"><animateMotion dur="7s" begin="-3.10231s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.471" fill="#FF7BAC" opacity="0.073"><animateMotion dur="7s" begin="-3.11077s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.522" fill="#FF7BAC" opacity="0.086"><animateMotion dur="7s" begin="-3.11923s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.572" fill="#FF7BAC" opacity="0.100"><animateMotion dur="7s" begin="-3.12769s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.621" fill="#FF7BAC" opacity="0.113"><animateMotion dur="7s" begin="-3.13615s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.668" fill="#FF7BAC" opacity="0.127"><animateMotion dur="7s" begin="-3.14462s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.715" fill="#FF7BAC" opacity="0.141"><animateMotion dur="7s" begin="-3.15308s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.761" fill="#FF7BAC" opacity="0.155"><animateMotion dur="7s" begin="-3.16154s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.806" fill="#FF7BAC" opacity="0.170"><animateMotion dur="7s" begin="-3.17000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.850" fill="#FF7BAC" opacity="0.184"><animateMotion dur="7s" begin="-3.17846s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.894" fill="#FF7BAC" opacity="0.199"><animateMotion dur="7s" begin="-3.18692s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.937" fill="#FF7BAC" opacity="0.213"><animateMotion dur="7s" begin="-3.19538s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="0.979" fill="#FF7BAC" opacity="0.228"><animateMotion dur="7s" begin="-3.20385s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.022" fill="#FF7BAC" opacity="0.243"><animateMotion dur="7s" begin="-3.21231s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.063" fill="#FF7BAC" opacity="0.258"><animateMotion dur="7s" begin="-3.22077s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.104" fill="#FF7BAC" opacity="0.273"><animateMotion dur="7s" begin="-3.22923s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.145" fill="#FF7BAC" opacity="0.288"><animateMotion dur="7s" begin="-3.23769s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.185" fill="#FF7BAC" opacity="0.303"><animateMotion dur="7s" begin="-3.24615s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.226" fill="#FF7BAC" opacity="0.318"><animateMotion dur="7s" begin="-3.25462s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.265" fill="#FF7BAC" opacity="0.333"><animateMotion dur="7s" begin="-3.26308s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.305" fill="#FF7BAC" opacity="0.349"><animateMotion dur="7s" begin="-3.27154s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.344" fill="#FF7BAC" opacity="0.364"><animateMotion dur="7s" begin="-3.28000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.382" fill="#FF7BAC" opacity="0.379"><animateMotion dur="7s" begin="-3.28846s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.421" fill="#FF7BAC" opacity="0.395"><animateMotion dur="7s" begin="-3.29692s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.459" fill="#FF7BAC" opacity="0.410"><animateMotion dur="7s" begin="-3.30538s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.497" fill="#FF7BAC" opacity="0.426"><animateMotion dur="7s" begin="-3.31385s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.534" fill="#FF7BAC" opacity="0.442"><animateMotion dur="7s" begin="-3.32231s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.572" fill="#FF7BAC" opacity="0.457"><animateMotion dur="7s" begin="-3.33077s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.609" fill="#FF7BAC" opacity="0.473"><animateMotion dur="7s" begin="-3.33923s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.646" fill="#FF7BAC" opacity="0.489"><animateMotion dur="7s" begin="-3.34769s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.683" fill="#FF7BAC" opacity="0.505"><animateMotion dur="7s" begin="-3.35615s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.719" fill="#FF7BAC" opacity="0.521"><animateMotion dur="7s" begin="-3.36462s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.756" fill="#FF7BAC" opacity="0.536"><animateMotion dur="7s" begin="-3.37308s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.792" fill="#FF7BAC" opacity="0.552"><animateMotion dur="7s" begin="-3.38154s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.828" fill="#FF7BAC" opacity="0.568"><animateMotion dur="7s" begin="-3.39000s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.863" fill="#FF7BAC" opacity="0.584"><animateMotion dur="7s" begin="-3.39846s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.899" fill="#FF7BAC" opacity="0.601"><animateMotion dur="7s" begin="-3.40692s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.934" fill="#FF7BAC" opacity="0.617"><animateMotion dur="7s" begin="-3.41538s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="1.970" fill="#FF7BAC" opacity="0.633"><animateMotion dur="7s" begin="-3.42385s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.005" fill="#FF7BAC" opacity="0.649"><animateMotion dur="7s" begin="-3.43231s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.040" fill="#FF7BAC" opacity="0.665"><animateMotion dur="7s" begin="-3.44077s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.074" fill="#FF7BAC" opacity="0.682"><animateMotion dur="7s" begin="-3.44923s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.109" fill="#FF7BAC" opacity="0.698"><animateMotion dur="7s" begin="-3.45769s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.144" fill="#FF7BAC" opacity="0.714"><animateMotion dur="7s" begin="-3.46615s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.178" fill="#FF7BAC" opacity="0.731"><animateMotion dur="7s" begin="-3.47462s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.212" fill="#FF7BAC" opacity="0.747"><animateMotion dur="7s" begin="-3.48308s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.246" fill="#FF7BAC" opacity="0.764"><animateMotion dur="7s" begin="-3.49154s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="15" fill="#39C5BB" opacity=".65" filter="url(#soft)"><animateMotion dur="7s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="3" fill="#C5FFF7"><animateMotion dur="7s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="13" fill="#FF7BAC" opacity=".6" filter="url(#soft)"><animateMotion dur="7s" begin="-3.5s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+    <circle r="2.3" fill="#FFB5D0"><animateMotion dur="7s" begin="-3.5s" repeatCount="indefinite"><mpath xlink:href="#orbit"/></animateMotion></circle>
+  </g>
+  <linearGradient id="reflectionFade" gradientUnits="userSpaceOnUse" x1="0" y1="134" x2="0" y2="194">
+    <stop stop-color="white"/><stop offset=".55" stop-color="#555555"/><stop offset="1" stop-color="black"/>
+  </linearGradient>
+  <mask id="reflectionMask" maskUnits="userSpaceOnUse" x="200" y="130" width="500" height="70"><rect x="200" y="130" width="500" height="70" fill="url(#reflectionFade)"/></mask>
+  <g id="floatingName">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" repeatCount="indefinite"/>
+    <text x="450" y="124" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="88" font-weight="800" letter-spacing="7" fill="url(#name)">JXCKY</text>
+  </g>
+</defs>
+<g transform="rotate(-10 450 100)">
+  <g clip-path="url(#back)"><use xlink:href="#lights"/></g>
+</g>
+<g mask="url(#reflectionMask)" opacity=".3">
+  <use xlink:href="#floatingName" transform="translate(0 260) scale(1 -1)"/>
+</g>
+<use xlink:href="#floatingName" opacity=".15" filter="url(#bloom)"/>
+<use xlink:href="#floatingName"/>
+<g transform="rotate(-10 450 100)">
+  <g clip-path="url(#front)"><use xlink:href="#lights"/></g>
+</g>
+</svg>
