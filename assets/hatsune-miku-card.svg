@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="title desc">
 <title id="title">Hatsune Miku fan card</title>
-<desc id="desc">Snow Miku on the left. Hatsune Miku title with a sweeping teal and pink glow and a swinging leek. Just a Hatsune Miku fan, no questions asked. Mikudayoooo.</desc>
 <defs>
   <linearGradient id="background" x2="1" y2="1"><stop stop-color="#142A39"/><stop offset="1" stop-color="#101D29"/></linearGradient>
   <linearGradient id="border"><stop stop-color="#39C5BB" stop-opacity=".7"/><stop offset=".65" stop-color="#39C5BB" stop-opacity=".22"/><stop offset="1" stop-color="#FF7BAC" stop-opacity=".65"/></linearGradient>
