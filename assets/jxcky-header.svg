@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="200" viewBox="0 0 900 200" role="img" aria-labelledby="title desc">
 <title id="title">JXCKY</title>
-<desc id="desc">Floating JXCKY in a shifting blue gradient, with a fading thirty-percent reflection beneath. Teal and pink tapered light trails orbit the name.</desc>
 <defs>
   <linearGradient id="name" x1="0" y1="0" x2="1" y2=".5" spreadMethod="reflect">
     <stop stop-color="#2979E8"/><stop offset=".5" stop-color="#9ADFFF"/><stop offset="1" stop-color="#368EF5"/>
